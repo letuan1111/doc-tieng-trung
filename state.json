@@ -1,0 +1,20 @@
+{
+ "srcPref": {
+  "XAU": "kraken",
+  "BTC": "kraken"
+ },
+ "offset": {},
+ "owner": "5775966809",
+ "tgOffset": 486683265,
+ "lastRun": 1797685823416,
+ "consSent": {},
+ "mt5err": "chưa cấu hình MT5",
+ "telegram": {
+  "configured": true,
+  "connected": true,
+  "bot": "GoldTradingSignal2026_bot",
+  "ok": true
+ },
+ "tgUpdErr": "",
+ "tgUpdates": 22
+}
